@@ -29,7 +29,7 @@ A Java Swing desktop and LAN-enabled parking management system designed for publ
 
 ## How to Run in NetBeans?
 
-- 1. Open the PublicParkingApp project in NetBeans.
+1. Open the PublicParkingApp project in NetBeans.
 2. Right-click the project -> Properties -> Run -> set Main Class to com.parkingapp.Main -> click OK.
 3. Click Run (F6) to start the Swing UI and embedded LAN server on port 8080.
 
@@ -37,7 +37,7 @@ A Java Swing desktop and LAN-enabled parking management system designed for publ
 
 ## Accessing from Mobile on the Same LAN
 
-- 1. Connect both the laptop and mobile device to the same Wi-Fi or hotspot network.
+1. Connect both the laptop and mobile device to the same Wi-Fi or hotspot network.
 2. Check the laptop's local IPv4 address (ipconfig on Windows or ip a on Linux).
 3. Allow Java (java.exe) / port 8080 on private networks in the firewall if prompted.
 4. Open http://<LAPTOP_IP>:8080 in the mobile browser, log in with a commuter vehicle number and password, select a parking lot, and hold an available slot.
